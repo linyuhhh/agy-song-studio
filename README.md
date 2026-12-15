@@ -43,8 +43,8 @@ agy-song-studio/
 ├── plugin.json                  # 插件清单与元信息
 ├── assets/
 │   ├── logo.svg                 # 插件朱印图标
-│   ├── scrolls/                 # 60 幅 1344×756 满幅高清画卷
-│   └── thumbs/                  # 60 幅 180×101 画廊缩略图
+│   └── scrolls/                 # 60 幅 1344×756 满幅高清画卷
+│       └── thumbs/              # 60 幅 180×101 画廊缩略图
 └── sidecars/song_studio/
     ├── sidecar.json             # Sidecar 启动配置
     ├── server.mjs               # 本地资源与热重载服务
