@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="ruBg" x1="12" y1="8" x2="116" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#dfe9e3"/>
+      <stop offset="55%" stop-color="#c6dad2"/>
+      <stop offset="100%" stop-color="#9fbab1"/>
+    </linearGradient>
+    <linearGradient id="mtn1" x1="16" y1="70" x2="112" y2="112" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#3c625b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#1e3936" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="mtn2" x1="20" y1="56" x2="108" y2="96" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#6b9188" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#487067" stop-opacity="0.72"/>
+    </linearGradient>
+  </defs>
+  <rect x="6" y="6" width="116" height="116" rx="28" fill="url(#ruBg)" stroke="#7c9c93" stroke-width="2.5"/>
+  <circle cx="90" cy="36" r="14" fill="#f7f2e4" fill-opacity="0.9"/>
+  <path d="M12 88 Q36 58 62 74 T116 68 L116 106 Q116 116 106 116 L22 116 Q12 116 12 106 Z" fill="url(#mtn2)"/>
+  <path d="M12 96 Q44 68 74 86 T116 82 L116 106 Q116 116 106 116 L22 116 Q12 116 12 106 Z" fill="url(#mtn1)"/>
+  <rect x="24" y="24" width="34" height="34" rx="7" fill="#b43c32"/>
+  <rect x="27" y="27" width="28" height="28" rx="4.5" fill="none" stroke="#f6efe2" stroke-opacity="0.65" stroke-width="1.4"/>
+  <text x="41" y="48" text-anchor="middle" fill="#fbf5ea" font-size="21" font-weight="700" font-family="KaiTi, STKaiti, Songti SC, serif">宋</text>
+</svg>

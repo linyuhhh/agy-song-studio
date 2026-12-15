@@ -1,0 +1,13 @@
+# OS & Editor junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs & temporary files
+*.log
+npm-debug.log*
+.tmp/
+tmp/
+
+# Dependencies (plugin uses zero runtime npm deps)
+node_modules/
