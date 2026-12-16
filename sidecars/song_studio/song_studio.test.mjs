@@ -121,3 +121,19 @@ test('Pure Ten-Dynasties runtime bundle is ultra-lightweight with zero inlined i
 test('Windows Junction entry path normalizer works cleanly', () => {
   assert.equal(normalizeEntryPath('./server.mjs'), normalizeEntryPath('server.mjs'));
 });
+
+test('Sidebar CSS scopes .bg-sidebar rules to outer sidebar shell without overriding inner virtualized headers', () => {
+  const code = buildRuntimeBundle(12345, DEFAULT_SETTINGS).getCode();
+  assert.ok(
+    !/\[data-testid="sidebar-split"\]\s*>\s*div:first-child\s+\.bg-sidebar(?:\s*\{|\s*::after)/.test(code),
+    'must not apply broad descendant .bg-sidebar rules that force position:relative on virtualized section headers',
+  );
+  assert.ok(
+    !/\.shrink-0\.flex\.bg-sidebar\s*\{/.test(code),
+    'must scope top titlebar .shrink-0.flex.bg-sidebar outside sidebar-split',
+  );
+  assert.ok(
+    code.includes('[data-testid="sidebar-split"] > div:first-child > .bg-sidebar'),
+    'must still style the outer sidebar container',
+  );
+});

@@ -1,0 +1,40 @@
+{
+  "name": "agy-song-studio",
+  "version": "1.8.0",
+  "description": "华夏雅境 · 十朝风华 — 纯粹轻量的中国历代美学插件（同时支持 Antigravity & DeepSeek Harness：十朝 60 套日夜主题 × 60 幅满幅高清画卷 + 真 3D WebGL2 开机运镜）",
+  "type": "module",
+  "main": "dsh/index.mjs",
+  "icon": "assets/logo.svg",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/linyuhhh/agy-song-studio.git"
+  },
+  "homepage": "https://github.com/linyuhhh/agy-song-studio",
+  "keywords": [
+    "antigravity",
+    "antigravity-plugin",
+    "deepseek",
+    "harness",
+    "dsh",
+    "dsh-plugin",
+    "theme",
+    "beautify",
+    "chinese-aesthetics"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "inject": [],
+      "platform": "web"
+    }
+  },
+  "exports": {
+    ".": "./dsh/index.mjs",
+    "./client": "./dsh/client.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  }
+}

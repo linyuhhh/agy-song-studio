@@ -1,6 +1,7 @@
 {
-  "command": "node",
+  "command": "C:\\Users\\yang\\.cache\\codex-runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
   "args": [
+    "--max-old-space-size=128",
     "server.mjs"
   ],
   "display_name": "华夏雅境 · 十朝风华",

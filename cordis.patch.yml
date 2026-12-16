@@ -1,0 +1,4 @@
+# DeepSeek Harness bundle patch: inserts 华夏雅境 · 十朝风华 into a profile's layer stack.
+- insert:
+    - id: agy-song-studio
+      name: 'agy-song-studio'
